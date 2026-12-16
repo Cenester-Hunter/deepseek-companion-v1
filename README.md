@@ -1,6 +1,13 @@
 # ARSMON PROJECT (DeepSeek Companion v1)
 
 A lightweight, floating Android AI companion that acts as a quick UI for the DeepSeek API. This is a community-driven, open-source project. It is **not** an official DeepSeek application.
+## What is ARSMON?
+
+ARSMON is a community-built, third-party AI companion overlay for Android. It sits on top of other apps as a lightweight floating assistant, uses your own DeepSeek API key (BYOK), and runs entirely client-side — no backend servers.
+
+**v1 scope (safe prototype):** a draggable floating overlay (`SYSTEM_ALERT_WINDOW`), tap-to-chat with BYOK, and a permanent STOP kill switch. No Accessibility screen reading, no autonomous actions, no backend.
+
+**Not:** an official DeepSeek product, and not a game. Mascot art (Scarlett and others) is a v2 asset, not part of v1.
 
 ## 🎯 Project Scope (v1)
 The goal of v1 is to build a "Safe Prototype" focusing on three core pillars:
